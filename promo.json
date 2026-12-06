@@ -1,7 +1,7 @@
 {
-  "aktif": false,
-  "judul": "Aplikasi baru dari pengembang yang sama!",
-  "pesan": "Tonton video promo & instal sekarang — gratis.",
-  "video": "https://www.youtube.com/watch?v=GANTI-DENGAN-ID-VIDEO",
-  "link_instal": "https://play.google.com/store/apps/details?id=GANTI-DENGAN-PACKAGE-APP-ANDA"
+  "aktif": true,
+  "judul": "🐾 Coba juga: Petualang Hewan!",
+  "pesan": "Aplikasi seru lain dari pengembang yang sama. Tonton videonya, lalu instal gratis di Play Store!",
+  "video": "https://youtube.com/shorts/Yw8gyAMSkNw?feature=shared",
+  "link_instal": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan"
 }
