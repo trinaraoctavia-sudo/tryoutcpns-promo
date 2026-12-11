@@ -3,5 +3,9 @@
   "judul": "🐾 Coba juga: Petualang Hewan!",
   "pesan": "Aplikasi seru lain dari pengembang yang sama. Tonton videonya, lalu instal gratis di Play Store!",
   "video": "https://youtube.com/shorts/Yw8gyAMSkNw?feature=shared",
-  "link_instal": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan"
+  "link_instal": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan",
+  "min_version_code": 0,
+  "update_wajib": true,
+  "update_judul": "Pembaruan Penting Tersedia",
+  "update_pesan": "Versi aplikasi yang Anda pakai sudah tidak didukung. Perbarui sekarang agar mendapat bank soal kisi-kisi terbaru dan perbaikan."
 }
