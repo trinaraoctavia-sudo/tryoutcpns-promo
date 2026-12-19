@@ -4,9 +4,9 @@
   "pesan": "Aplikasi seru lain dari pengembang yang sama. Tonton videonya, lalu instal gratis di Play Store!",
   "video": "https://youtube.com/shorts/Yw8gyAMSkNw?feature=shared",
   "link_instal": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan",
-  "min_version_code": 0,
+  "min_version_code": 49,
   "update_wajib": true,
   "update_judul": "Pembaruan Penting Tersedia",
-  "update_pesan": "Versi aplikasi yang Anda pakai sudah tidak didukung. Perbarui sekarang agar mendapat bank soal kisi-kisi terbaru dan perbaikan.",
+  "update_pesan": "Versi baru 2.34 sudah rilis: bank 391 soal kisi-kisi KepmenPANRB 674/2026, TKP seimbang, papan nomor soal hijau, dan perbaikan lain. Perbarui sekarang agar latihan Anda makin akurat!",
   "admin_code": "git-miyu"
 }
